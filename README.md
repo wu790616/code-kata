@@ -14,6 +14,7 @@ Record my solutions in coding practice websites
 |[BlackJack](https://exercism.org/tracks/ruby/exercises/blackjack)|[Ruby](https://github.com/wu790616/code-kata/blob/master/ruby/exercism/blackjack.rb)|Case||2024-07-24|
 |[Bird Count](https://exercism.org/tracks/ruby/exercises/bird-count)|[Ruby](https://github.com/wu790616/code-kata/blob/master/ruby/exercism/bird_count.rb)|Arrays, Enumeration||2024-09-22|
 |[Boutique Inventory](https://exercism.org/tracks/ruby/exercises/boutique-inventory)|[Ruby](https://github.com/wu790616/code-kata/blob/master/ruby/exercism/boutique_inventory.rb)|Advanced Enumeration||2024-12-29|
+|[Last Will](https://exercism.org/tracks/ruby/exercises/last-will)|[Ruby](https://github.com/wu790616/code-kata/blob/master/ruby/exercism/last_will.rb)|Namespaces||2026-08-16|
 ### [AOC](https://adventofcode.com/)
 - [Advent of Code 2021](https://adventofcode.com/2021): [Solutions](https://github.com/wu790616/code-kata/tree/master/ruby/aoc/aoc_2021)
 
